@@ -1,0 +1,26 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated output files & local reference docs
+*.docx
+*.xlsx
+LETTER.doc
+1000752788.jpeg
+PROGRAMS DROPDOWN.txt
+crop_*.jpg
